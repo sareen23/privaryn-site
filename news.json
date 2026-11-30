@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "items": [
+  {
+   "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+   "url": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+   "source": "Infosecurity Magazine",
+   "date": "2026-11-30"
+  },
   {
    "title": "Home Office Reprimanded After GDPR Failure at the Border",
    "url": "https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/",
@@ -17,12 +23,6 @@
    "title": "California Regulators Focus on CCPA Opt-Out Compliance",
    "url": "https://www.insideprivacy.com/state-privacy/california-regulators-focus-on-ccpa-opt-out-compliance/",
    "source": "Inside Privacy",
-   "date": "2026-11-24"
-  },
-  {
-   "title": "LaLiga Says Football Fans’ Personal Data Stolen",
-   "url": "https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/",
-   "source": "Infosecurity Magazine",
    "date": "2026-11-24"
   },
   {
