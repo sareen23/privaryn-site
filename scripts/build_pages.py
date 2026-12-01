@@ -268,6 +268,76 @@ ARTICLES.insert(0, {
     ],
 })
 
+ARTICLES.insert(0, {
+    "slug": "new-state-privacy-rules-2027-without-rebuilding",
+    "title": "New U.S. state privacy rules arrive in 2027: how to absorb them without rebuilding",
+    "short": "New state privacy rules in 2027",
+    "date": "2026-11-30",
+    "desc": "Several new state privacy laws and amendments take effect in 2027. Here is how to absorb them into one program, instead of starting a new project for every state.",
+    "body": """
+<p class="lede">Every year brings another round of state privacy changes, and 2027 is no exception. Organizations that treat each new law as a separate project end up with a patchwork of processes that nobody can maintain. Organizations that treat each one as an update to a common program barely notice.</p>
+
+<h2>What is arriving</h2>
+<p>According to a recent law-firm summary (see sources below), several changes take effect around the start of 2027:</p>
+<ul>
+<li><strong>New comprehensive laws</strong> in Louisiana and Oklahoma, effective January 1, 2027, and in Alabama, effective May 1, 2027.</li>
+<li><strong>Amendments to Delaware's privacy act</strong>, beginning January 1, 2027, including a lower applicability threshold and broader treatment of sensitive data.</li>
+<li><strong>A California law on browser opt-out signals</strong>, operative January 1, 2027, which requires browsers to offer a one-click way for people to send an opt-out preference.</li>
+</ul>
+<p>Details, thresholds and exemptions differ from state to state, and they can change before the dates arrive. Confirm the current position for your organization with your counsel.</p>
+
+<h2>The differences that matter in practice</h2>
+<p>These laws share a familiar core: notice, access, deletion, opt-outs and limits on sensitive data. The differences are where programs get tangled. The same summary notes, for example, that:</p>
+<ul>
+<li>Some of the new laws require businesses to recognize opt-out signals sent through browser or device settings, while at least one does not.</li>
+<li>Applicability tests vary. Some depend on the number of consumers, one on revenue alone, and some exempt smaller businesses.</li>
+<li>Definitions of sensitive data and rules on selling it are not identical.</li>
+<li>Cure periods, which let a business fix a problem after notice, differ in length and in whether they expire.</li>
+</ul>
+<p>None of these differences needs a new process. Each needs a decision about whether your common standard already covers it.</p>
+
+<h2>Set one standard, then handle the exceptions</h2>
+<p>The most durable approach is to build to a high common standard and treat state differences as a small number of documented exceptions.</p>
+<ul>
+<li><strong>Pick the strictest reasonable baseline.</strong> Honoring opt-out signals everywhere, and applying the same sensitive-data rules everywhere, is often cheaper than maintaining state-by-state logic.</li>
+<li><strong>Keep a short list of true exceptions.</strong> Where a state really does differ, such as a threshold or a notice, record it in a mapping table rather than in a separate workflow.</li>
+<li><strong>Map controls to requirements.</strong> A common set of controls, mapped to each law, turns a new law into a mapping exercise. This is the approach we describe in <a href="/insights/turning-privacy-regulation-into-workflows/">From regulation to workflow</a>.</li>
+</ul>
+
+<h2>A practical 90-day plan</h2>
+<h3>1. Confirm whether each change applies to you</h3>
+<p>Work with counsel to test each law against your size, your data and your customers. Write down the conclusion and the reasoning. A documented "this does not apply, because..." is a useful record.</p>
+<h3>2. Check your signals and your data</h3>
+<p>Test how your website and apps respond to browser opt-out signals today. Confirm that your data map shows where sensitive data lives and who it is shared with, since several of these laws turn on exactly that.</p>
+<h3>3. Update notices and contracts once</h3>
+<p>Revise your privacy notice and vendor terms in one pass, covering the whole set of changes, rather than editing them for each law as it lands.</p>
+<h3>4. Update the workflows that people actually use</h3>
+<p>Change intake forms, request handling and assessment triggers where needed, then tell the teams who run them. The legal text matters less than whether the daily process produces the right result.</p>
+<h3>5. Make sure your platform can keep up</h3>
+<p>If your privacy platform cannot honor a new signal or map a new requirement without heavy rework, find that out now. We cover the usual causes in <a href="/insights/why-privacy-platforms-stall-after-go-live/">Why privacy platforms stall after go-live</a>.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Starting a project per state.</strong> It multiplies maintenance and invites inconsistency.</li>
+<li><strong>Waiting for the effective date.</strong> Signals, notices and vendor contracts take weeks, not days.</li>
+<li><strong>Relying on a single summary.</strong> Law-firm summaries are a starting point. The statutes and regulators' guidance are the authority.</li>
+</ul>
+
+<h2>Sources and further reading</h2>
+<ul>
+<li><a href="https://www.afslaw.com/perspectives/privacy-counsel/new-year-new-rules-state-privacy-changes-taking-effect-2027" target="_blank" rel="noopener noreferrer">ArentFox Schiff: New Year, New Rules: State Privacy Changes Taking Effect in 2027</a> (October 28, 2026)</li>
+</ul>
+<p>This article is general information, not legal advice. Dates and requirements may change.</p>
+""",
+    "takeaways": [
+        "Several state privacy changes take effect in 2027, and they differ on thresholds, signals and sensitive data.",
+        "Build to one high common standard, and document the few real state exceptions.",
+        "Test how your site responds to browser opt-out signals before the dates arrive.",
+        "Update notices, vendor terms and workflows in one pass instead of one law at a time.",
+        "Treat summaries as a starting point and confirm the current position with counsel.",
+    ],
+})
+
 INDUSTRIES = [
     {
         "slug": "financial-services",
