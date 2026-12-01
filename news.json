@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "title": "2026 Year in Review: Video Privacy Protection Act Litigation Trends",
+   "url": "https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/",
+   "source": "Privacy World",
+   "date": "2026-11-30"
+  },
   {
    "title": "Boston Scientific Notifies Customers About Personal Data Breach",
    "url": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
@@ -41,12 +47,6 @@
    "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
    "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
    "source": "EDPB",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "App Store Age Verification Laws: Your Questions, Answered (Updated)",
-   "url": "https://www.privacyworld.blog/2026/11/app-store-age-verification-laws-your-questions-answered-updated/",
-   "source": "Privacy World",
    "date": "2026-11-19"
   }
  ]
