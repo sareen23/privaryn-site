@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
   {
-   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
-   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-   "source": "The Record",
-   "date": "2026-12-01"
+   "title": "No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span",
+   "url": "https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/",
+   "source": "Privacy World",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority",
+   "url": "https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/",
+   "source": "Inside Privacy",
+   "date": "2026-12-03"
   },
   {
    "title": "2026 Year in Review: Video Privacy Protection Act Litigation Trends",
@@ -38,16 +44,10 @@
    "date": "2026-11-24"
   },
   {
-   "title": "Buyer Beware: Virginia Positioned as the New Privacy Litigation Battleground",
-   "url": "https://www.privacyworld.blog/2026/11/buyer-beware-virginia-positioned-as-the-new-privacy-litigation-battleground/",
-   "source": "Privacy World",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "HHS Finalizes Changes to the HIPAA Privacy Rule",
-   "url": "https://www.insideprivacy.com/health-privacy/hhs-finalizes-changes-to-the-hipaa-privacy-rule/",
-   "source": "Inside Privacy",
-   "date": "2026-11-20"
+   "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
+   "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
+   "source": "EDPB",
+   "date": "2026-11-19"
   }
  ]
 }
