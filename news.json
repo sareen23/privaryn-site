@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+   "url": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
+   "source": "Infosecurity Magazine",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "The year AI changed discovery: eDiscovery lessons from 2026",
+   "url": "https://www.dataprotectionreport.com/2026/12/the-year-ai-changed-discovery-ediscovery-lessons-from-2026/",
+   "source": "Data Protection Report",
+   "date": "2026-12-03"
+  },
   {
    "title": "No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span",
    "url": "https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/",
@@ -26,12 +38,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Home Office Reprimanded After GDPR Failure at the Border",
-   "url": "https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-11-26"
-  },
-  {
    "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
    "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
    "source": "EDPB",
@@ -42,12 +48,6 @@
    "url": "https://www.insideprivacy.com/state-privacy/california-regulators-focus-on-ccpa-opt-out-compliance/",
    "source": "Inside Privacy",
    "date": "2026-11-24"
-  },
-  {
-   "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-   "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-   "source": "EDPB",
-   "date": "2026-11-19"
   }
  ]
 }
