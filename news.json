@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "title": "AI and health care – clinic’s ambient audio recordings not discoverable",
+   "url": "https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/",
+   "source": "Data Protection Report",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
+   "url": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
+   "source": "Infosecurity Magazine",
+   "date": "2026-12-07"
+  },
   {
    "title": "MAKING SENSE OF THE MAJOR CHANGES FOR MINORS ONLINE",
    "url": "https://www.privacyworld.blog/2026/12/making-sense-of-the-major-changes-for-minors-online/",
@@ -10,12 +22,6 @@
   {
    "title": "DoorDash Hit by AI Attack, Customer Data Breached",
    "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
-   "url": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
    "source": "Infosecurity Magazine",
    "date": "2026-12-04"
   },
@@ -42,12 +48,6 @@
    "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
    "source": "EDPB",
    "date": "2026-11-25"
-  },
-  {
-   "title": "California Regulators Focus on CCPA Opt-Out Compliance",
-   "url": "https://www.insideprivacy.com/state-privacy/california-regulators-focus-on-ccpa-opt-out-compliance/",
-   "source": "Inside Privacy",
-   "date": "2026-11-24"
   }
  ]
 }
