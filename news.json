@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "title": "Policies are not enough: Recent NYDFS $4.75 M and $2M fines",
    "url": "https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/",
    "source": "Data Protection Report",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI",
+   "url": "https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/",
+   "source": "Inside Privacy",
    "date": "2026-12-08"
   },
   {
@@ -17,12 +23,6 @@
    "title": "AI and health care – clinic’s ambient audio recordings not discoverable",
    "url": "https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/",
    "source": "Data Protection Report",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "UN Refugee Agency says 660,000 impacted by data breach",
-   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-   "source": "The Record",
    "date": "2026-12-07"
   },
   {
