@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+   "url": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+   "source": "Infosecurity Magazine",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "BREAKING: Unanimous Supreme Court Expands Who Can Sue Under the VPPA",
+   "url": "https://www.privacyworld.blog/2026/12/breaking-unanimous-supreme-court-expands-who-can-sue-under-the-vppa/",
+   "source": "Privacy World",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "source": "The Record",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+   "url": "https://therecord.media/japan-cyberattack-political-party",
+   "source": "The Record",
+   "date": "2026-12-09"
+  },
   {
    "title": "Policies are not enough: Recent NYDFS $4.75 M and $2M fines",
    "url": "https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/",
@@ -24,30 +48,6 @@
    "url": "https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/",
    "source": "Data Protection Report",
    "date": "2026-12-07"
-  },
-  {
-   "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
-   "url": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "MAKING SENSE OF THE MAJOR CHANGES FOR MINORS ONLINE",
-   "url": "https://www.privacyworld.blog/2026/12/making-sense-of-the-major-changes-for-minors-online/",
-   "source": "Privacy World",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "DoorDash Hit by AI Attack, Customer Data Breached",
-   "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span",
-   "url": "https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/",
-   "source": "Privacy World",
-   "date": "2026-12-03"
   }
  ]
 }
