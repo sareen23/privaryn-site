@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
+  {
+   "title": "Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global",
+   "url": "https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/",
+   "source": "Inside Privacy",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "source": "The Record",
+   "date": "2026-12-10"
+  },
   {
    "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
    "url": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
@@ -8,21 +20,15 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Attorney General Bonta, Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers’ Right to Opt-Out of the Sale of Their Personal Information Through Glo",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-nationwide-partners-announce-bipartisan-privacy-sweep",
+   "source": "California AG",
+   "date": "2026-12-09"
+  },
+  {
    "title": "BREAKING: Unanimous Supreme Court Expands Who Can Sue Under the VPPA",
    "url": "https://www.privacyworld.blog/2026/12/breaking-unanimous-supreme-court-expands-who-can-sue-under-the-vppa/",
    "source": "Privacy World",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-   "source": "The Record",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-   "url": "https://therecord.media/japan-cyberattack-political-party",
-   "source": "The Record",
    "date": "2026-12-09"
   },
   {
@@ -41,12 +47,6 @@
    "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health",
    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
    "source": "California AG",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "AI and health care – clinic’s ambient audio recordings not discoverable",
-   "url": "https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/",
-   "source": "Data Protection Report",
    "date": "2026-12-07"
   }
  ]
