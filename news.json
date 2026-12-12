@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "title": "Nine Privacy Regulators Collaborate on Global Privacy Control Signal Enforcement: CalPrivacy, California Office of the Attorney General, and Seven Other State Attorneys G",
+   "url": "https://www.privacyworld.blog/2026/12/nine-privacy-regulators-collaborate-on-global-privacy-control-signal-enforcement-calprivacy-california-office-of-the-attorney-general-and-seven-other-state-attorneys-general-launch-bipartisan-sweep/",
+   "source": "Privacy World",
+   "date": "2026-12-11"
+  },
   {
    "title": "Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global",
    "url": "https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/",
    "source": "Inside Privacy",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-   "source": "The Record",
    "date": "2026-12-10"
   },
   {
@@ -44,9 +44,9 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians’ Safety, Privacy, and Health",
-   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
-   "source": "California AG",
+   "title": "AI and health care – clinic’s ambient audio recordings not discoverable",
+   "url": "https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/",
+   "source": "Data Protection Report",
    "date": "2026-12-07"
   }
  ]
