@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "title": "End of year message from EDPB Chair Anu Talus",
+   "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+   "source": "EDPB",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "The UK’s National Cyber Action Plan: Key Takeaways for UK Businesses",
+   "url": "https://www.privacyworld.blog/2026/12/the-uks-national-cyber-action-plan-key-takeaways-for-uk-businesses/",
+   "source": "Privacy World",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+   "source": "EDPB",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Attorney General Bonta Secures $59 Million in Settlement from AT&T Over Data Breaches Involving Customer Data",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-59-million-settlement-att-over-data-breaches",
+   "source": "California AG",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Attorney General Bonta Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale",
+   "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-major-privacy-and-ai-safety-protections",
+   "source": "California AG",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The EU Digital Omnibus: Key Issues to Watch in 2027",
+   "url": "https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/",
+   "source": "Inside Privacy",
+   "date": "2026-12-17"
+  },
   {
    "title": "Surveillance Pricing Toolkit: Staying Ahead of the Curve",
    "url": "https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/",
@@ -8,46 +44,10 @@
    "date": "2026-12-17"
   },
   {
-   "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection sea",
-   "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
-   "source": "EDPB",
-   "date": "2026-12-16"
-  },
-  {
    "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
    "source": "FTC",
    "date": "2026-12-16"
-  },
-  {
-   "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-   "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-   "source": "EDPB",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks",
-   "url": "https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/",
-   "source": "Inside Privacy",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Making a List, Checking It Twice: 2026 VPPA Year in Review",
-   "url": "https://www.privacyworld.blog/2026/12/making-a-list-checking-it-twice-2026-vppa-year-in-review/",
-   "source": "Privacy World",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Nine Privacy Regulators Collaborate on Global Privacy Control Signal Enforcement: CalPrivacy, California Office of the Attorney General, and Seven Other State Attorneys G",
-   "url": "https://www.privacyworld.blog/2026/12/nine-privacy-regulators-collaborate-on-global-privacy-control-signal-enforcement-calprivacy-california-office-of-the-attorney-general-and-seven-other-state-attorneys-general-launch-bipartisan-sweep/",
-   "source": "Privacy World",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
-   "url": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-12-10"
   }
  ]
 }
