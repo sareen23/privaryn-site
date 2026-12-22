@@ -1,53 +1,53 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-22",
  "items": [
   {
-   "title": "California Regulators Focus on CCPA Opt-Out Compliance",
-   "url": "https://www.insideprivacy.com/state-privacy/california-regulators-focus-on-ccpa-opt-out-compliance/",
-   "source": "Inside Privacy",
-   "date": "2026-11-24"
+   "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+   "source": "FTC",
+   "date": "2026-12-22"
   },
   {
-   "title": "LaLiga Says Football Fans’ Personal Data Stolen",
-   "url": "https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-11-24"
+   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+   "source": "FTC",
+   "date": "2026-12-22"
   },
   {
-   "title": "Cleverbridge Confirms Customers’ Payment Card Data Breached",
-   "url": "https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-11-23"
-  },
-  {
-   "title": "Buyer Beware: Virginia Positioned as the New Privacy Litigation Battleground",
-   "url": "https://www.privacyworld.blog/2026/11/buyer-beware-virginia-positioned-as-the-new-privacy-litigation-battleground/",
+   "title": "Decisions, Decisions: Colorado issues ADMT Act Rules",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
    "source": "Privacy World",
-   "date": "2026-11-20"
+   "date": "2026-12-22"
   },
   {
-   "title": "HHS Finalizes Changes to the HIPAA Privacy Rule",
-   "url": "https://www.insideprivacy.com/health-privacy/hhs-finalizes-changes-to-the-hipaa-privacy-rule/",
-   "source": "Inside Privacy",
-   "date": "2026-11-20"
-  },
-  {
-   "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-   "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-   "source": "EDPB",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
-   "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
-   "source": "EDPB",
-   "date": "2026-11-19"
-  },
-  {
-   "title": "App Store Age Verification Laws: Your Questions, Answered (Updated)",
-   "url": "https://www.privacyworld.blog/2026/11/app-store-age-verification-laws-your-questions-answered-updated/",
+   "title": "Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business",
+   "url": "https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/",
    "source": "Privacy World",
-   "date": "2026-11-19"
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+   "url": "https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
+   "source": "Inside Privacy",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "ICO Warns of Record Year for Cyber-Related Data Breaches",
+   "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
+   "source": "Infosecurity Magazine",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "End of year message from EDPB Chair Anu Talus",
+   "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+   "source": "EDPB",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+   "source": "EDPB",
+   "date": "2026-12-17"
   }
  ]
 }
