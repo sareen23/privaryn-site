@@ -282,7 +282,7 @@ ARTICLES.insert(0, {
 <ul>
 <li><strong>New comprehensive laws</strong> in Louisiana and Oklahoma, effective January 1, 2027, and in Alabama, effective May 1, 2027.</li>
 <li><strong>Amendments to Delaware's privacy act</strong>, beginning January 1, 2027, including a lower applicability threshold and broader treatment of sensitive data.</li>
-<li><strong>A California law on browser opt-out signals</strong>, operative January 1, 2027, which requires browsers to offer a one-click way for people to send an opt-out preference.</li>
+<li><strong>A California law on browser opt-out signals</strong>, operative January 1, 2027, which requires browsers to offer an opt-out preference setting that is easy to locate and configure.</li>
 </ul>
 <p>Details, thresholds and exemptions differ from state to state, and they can change before the dates arrive. Confirm the current position for your organization with your counsel.</p>
 
@@ -309,6 +309,13 @@ ARTICLES.insert(0, {
 <p>Work with counsel to test each law against your size, your data and your customers. Write down the conclusion and the reasoning. A documented "this does not apply, because..." is a useful record.</p>
 <h3>2. Check your signals and your data</h3>
 <p>Test how your website and apps respond to browser opt-out signals today. Confirm that your data map shows where sensitive data lives and who it is shared with, since several of these laws turn on exactly that.</p>
+<p>Do not stop at whether your consent banner recognizes Global Privacy Control (GPC). Verify that advertising trackers are blocked before any sharing occurs, that opt-outs extend to linked pseudonymous profiles, and that account-level preferences carry through to downstream systems. California published a proposal in December that points in this direction. It is not final, and your existing obligations to honor qualifying signals still apply.</p>
+<p>Three practical QA scenarios:</p>
+<ul>
+<li><strong>First visit with GPC enabled:</strong> inspect network requests before the banner loads.</li>
+<li><strong>Returning signed-out visitor:</strong> verify linked profiles and advertising cookie syncing.</li>
+<li><strong>Signed-in visitor:</strong> verify the opt-out persists across the account and associated systems.</li>
+</ul>
 <h3>3. Update notices and contracts once</h3>
 <p>Revise your privacy notice and vendor terms in one pass, covering the whole set of changes, rather than editing them for each law as it lands.</p>
 <h3>4. Update the workflows that people actually use</h3>
