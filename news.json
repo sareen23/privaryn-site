@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "source": "The Record",
+   "date": "2026-12-23"
+  },
   {
    "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
@@ -42,12 +48,6 @@
    "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
    "source": "EDPB",
    "date": "2026-12-18"
-  },
-  {
-   "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
-   "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
-   "source": "EDPB",
-   "date": "2026-12-17"
   }
  ]
 }
