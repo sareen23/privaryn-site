@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "title": "CalPrivacy Publishes Risk Assessment Compliance Checklist",
+   "url": "https://www.insideprivacy.com/ccpa/calprivacy-publishes-risk-assessment-compliance-checklist/",
+   "source": "Inside Privacy",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
+   "url": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
+   "source": "Infosecurity Magazine",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Privacy World Week in Review",
+   "url": "https://www.privacyworld.blog/2026/12/privacy-world-week-in-review-96/",
+   "source": "Privacy World",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence",
+   "url": "https://www.insideprivacy.com/cybersecurity-2/u-s-government-cybersecurity-agencies-urge-accelerated-transition-to-post-quantum-cryptography-amid-advances-in-artificial-intelligence/",
+   "source": "Inside Privacy",
+   "date": "2026-12-23"
+  },
   {
    "title": "Fidelity becomes latest UK investment platform to report data breach",
    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
@@ -24,30 +48,6 @@
    "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
    "source": "Privacy World",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business",
-   "url": "https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/",
-   "source": "Privacy World",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
-   "url": "https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
-   "source": "Inside Privacy",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "ICO Warns of Record Year for Cyber-Related Data Breaches",
-   "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
-   "source": "Infosecurity Magazine",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "End of year message from EDPB Chair Anu Talus",
-   "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
-   "source": "EDPB",
-   "date": "2026-12-18"
   }
  ]
 }
